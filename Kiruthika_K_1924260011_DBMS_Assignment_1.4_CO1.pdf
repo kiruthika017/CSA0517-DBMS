@@ -1,0 +1,2835 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 8
+/Kids [ 4 0 R 11 0 R 14 0 R 17 0 R 20 0 R 23 0 R 26 0 R 29 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 8586
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .760784 .811765 RG
+.4 w
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 7 Tf 8.4 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Akshaya Sangeetha | CSA0517 | Assignment 1.4 \226 CO1) Tj T* ET
+BT 1 0 0 1 516.3997 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 765.0236 cm
+Q
+q
+1 0 0 1 62.69291 745.0236 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL 89.60888 0 Td (DATABASE MANAGEMENT SYSTEMS) Tj T* -89.60888 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 727.0236 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL 177.4299 0 Td (ASSIGNMENT 1.4 \226 CO1) Tj T* -177.4299 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 590.0236 cm
+q
+.137255 .223529 .356863 rg
+n 0 125 453.5433 -17 re f*
+1 1 1 rg
+n 0 108 453.5433 -18 re f*
+.952941 .964706 .980392 rg
+n 0 90 453.5433 -18 re f*
+1 1 1 rg
+n 0 72 453.5433 -18 re f*
+.952941 .964706 .980392 rg
+n 0 54 453.5433 -18 re f*
+1 1 1 rg
+n 0 36 453.5433 -18 re f*
+.952941 .964706 .980392 rg
+n 0 18 453.5433 -18 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 112 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Field) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 112 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Details) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 94 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Name) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 94 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Akshaya Sangeetha) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Register Number) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 76 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (____________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Course Code) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 58 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CSA0517) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Course Name) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 40 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Database Management Systems) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Total Marks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 22 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Submission Date) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (____________________________) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .709804 .760784 RG
+.45 w
+n 0 125 m 453.5433 125 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 125 l S
+n 453.5433 0 m 453.5433 125 l S
+n 0 108 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 136.063 0 m 136.063 125 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 582.0236 cm
+Q
+q
+1 0 0 1 62.69291 551.6236 cm
+q
+BT 1 0 0 1 0 15.6 Tm 12.2 TL /F2 8.8 Tf .12549 .156863 .2 rg (Assignment Title:) Tj /F1 8.8 Tf ( Design, Analyse and Validate a Storage and Indexing Strategy for the Museum Condition-Report) Tj T* (Database) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 533.4236 cm
+q
+BT 1 0 0 1 0 3.4 Tm 12.2 TL /F2 8.8 Tf .12549 .156863 .2 rg (Scenario:) Tj /F1 8.8 Tf ( Meridian Museum \226 Collection Loans and Exhibition Planning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 503.0236 cm
+q
+BT 1 0 0 1 0 15.6 Tm -0.039562 Tw 12.2 TL /F2 8.8 Tf .12549 .156863 .2 rg (Changed Requirement:) Tj /F1 8.8 Tf ( Artifacts may have shared legal ownership, and ownership shares can change while an existing) Tj T* 0 Tw (loan remains in force. The custody record must remain distinct from ownership history.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 461.0236 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 19 Tm /F2 13 Tf 16 TL (TASK 10 \226 Compare with File-Based, Network and Hierarchical Models \(4) Tj T* (Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 440.0236 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (10.1 Representation of LENDER\226LOAN\226CURATOR access paths) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 385.2236 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (In the selected relational design, a LOAN record connects one lender, one coordinating curator and one exhibition. Each) Tj T* (loan contains one or more LOAN_OBJECT records. The same lender or curator can participate in many different loan) Tj T* (occurrences. A LOAN_OBJECT identifies the artifact and stores the custody period; CONDITION_REPORT records the) Tj T* (evidence for that particular object and loan.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 255.4992 cm
+BT /F2 8 Tf 9.6 TL ET
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 115.7244 Tm (Relational access path) Tj T* ET
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+3 28.34646 m
+106.8425 28.34646 l
+108.5009 28.34646 109.8425 29.68806 109.8425 31.34646 c
+109.8425 76.37008 l
+109.8425 78.02848 108.5009 79.37008 106.8425 79.37008 c
+3 79.37008 l
+1.3416 79.37008 0 78.02848 0 76.37008 c
+0 31.34646 l
+0 29.68806 1.3416 28.34646 3 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 25.75226 50.85827 Tm (LENDER / PARTY) Tj T* ET
+.137255 .223529 .356863 RG
+n 110.8425 53.85827 m 123.0157 53.85827 l S
+n 120.0157 55.85827 m 123.0157 53.85827 l S
+n 120.0157 51.85827 m 123.0157 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+127.0157 28.34646 m
+230.8583 28.34646 l
+232.5167 28.34646 233.8583 29.68806 233.8583 31.34646 c
+233.8583 76.37008 l
+233.8583 78.02848 232.5167 79.37008 230.8583 79.37008 c
+127.0157 79.37008 l
+125.3573 79.37008 124.0157 78.02848 124.0157 76.37008 c
+124.0157 31.34646 l
+124.0157 29.68806 125.3573 28.34646 127.0157 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 169.0215 58.85827 Tm (LOAN) Tj T* ET
+BT 1 0 0 1 152.2915 50.85827 Tm (\(lender, curator,) Tj T* ET
+BT 1 0 0 1 161.241 42.85827 Tm (exhibition\)) Tj T* ET
+.137255 .223529 .356863 RG
+n 234.8583 53.85827 m 247.0315 53.85827 l S
+n 244.0315 55.85827 m 247.0315 53.85827 l S
+n 244.0315 51.85827 m 247.0315 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+251.0315 28.34646 m
+354.874 28.34646 l
+356.5324 28.34646 357.874 29.68806 357.874 31.34646 c
+357.874 76.37008 l
+357.874 78.02848 356.5324 79.37008 354.874 79.37008 c
+251.0315 79.37008 l
+249.3731 79.37008 248.0315 78.02848 248.0315 76.37008 c
+248.0315 31.34646 l
+248.0315 29.68806 249.3731 28.34646 251.0315 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 276.8953 54.85827 Tm (LOAN_OBJECT) Tj T* ET
+BT 1 0 0 1 271.5438 46.85827 Tm (\(artifact + custody\)) Tj T* ET
+.137255 .223529 .356863 RG
+n 358.874 53.85827 m 371.0472 53.85827 l S
+n 368.0472 55.85827 m 371.0472 53.85827 l S
+n 368.0472 51.85827 m 371.0472 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+375.0472 28.34646 m
+478.8898 28.34646 l
+480.5482 28.34646 481.8898 29.68806 481.8898 31.34646 c
+481.8898 76.37008 l
+481.8898 78.02848 480.5482 79.37008 478.8898 79.37008 c
+375.0472 79.37008 l
+373.3888 79.37008 372.0472 78.02848 372.0472 76.37008 c
+372.0472 31.34646 l
+372.0472 29.68806 373.3888 28.34646 375.0472 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 390.7995 50.85827 Tm (CONDITION_REPORT) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 237.4992 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Hierarchical tree representation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 170.4992 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 52.2 Tm /F1 8.8 Tf 12.2 TL (A hierarchical model has one parent for each child. A possible tree is LENDER ) Tj /F3 8.8 Tf 12.2 TL (\256) Tj /F1 8.8 Tf 12.2 TL ( LOAN ) Tj /F3 8.8 Tf 12.2 TL (\256) Tj /F1 8.8 Tf 12.2 TL ( LOAN_OBJECT ) Tj /F3 8.8 Tf 12.2 TL (\256) Tj /F1 8.8 Tf 12.2 TL T* (CONDITION_REPORT, with CURATOR placed as an attribute or a separate branch. This works for retrieving all objects) Tj T* (under one loan, but it does not naturally represent one curator participating in many loans or one person acting as both) Tj T* (lender and curator without duplication. Shared ownership also cannot be represented naturally as multiple owners of one) Tj T* (artifact.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+55 22 230 14 re
+f*
+0.356863 0.396078 0.45098 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 56.7 28.3 Tm
+(Kiruthika K \174 1924260011 \174 CSA0517) Tj
+T*
+ET
+1 1 1 rg
+n
+199 671 145 31 re
+f*
+0.12549 0.156863 0.2 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 203 689 Tm
+(Kiruthika K) Tj
+T*
+ET
+BT
+1 0 0 1 203 673 Tm
+(1924260011) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Symbol
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 13 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 12182
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .760784 .811765 RG
+.4 w
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 7 Tf 8.4 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Akshaya Sangeetha | CSA0517 | Assignment 1.4 \226 CO1) Tj T* ET
+BT 1 0 0 1 516.3997 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 662.9764 cm
+BT /F2 8 Tf 9.6 TL ET
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 115.7244 Tm (Hierarchical tree path) Tj T* ET
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+3 28.34646 m
+106.8425 28.34646 l
+108.5009 28.34646 109.8425 29.68806 109.8425 31.34646 c
+109.8425 76.37008 l
+109.8425 78.02848 108.5009 79.37008 106.8425 79.37008 c
+3 79.37008 l
+1.3416 79.37008 0 78.02848 0 76.37008 c
+0 31.34646 l
+0 29.68806 1.3416 28.34646 3 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 40.53276 50.85827 Tm (LENDER) Tj T* ET
+.137255 .223529 .356863 RG
+n 110.8425 53.85827 m 123.0157 53.85827 l S
+n 120.0157 55.85827 m 123.0157 53.85827 l S
+n 120.0157 51.85827 m 123.0157 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+127.0157 28.34646 m
+230.8583 28.34646 l
+232.5167 28.34646 233.8583 29.68806 233.8583 31.34646 c
+233.8583 76.37008 l
+233.8583 78.02848 232.5167 79.37008 230.8583 79.37008 c
+127.0157 79.37008 l
+125.3573 79.37008 124.0157 78.02848 124.0157 76.37008 c
+124.0157 31.34646 l
+124.0157 29.68806 125.3573 28.34646 127.0157 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 169.0215 50.85827 Tm (LOAN) Tj T* ET
+.137255 .223529 .356863 RG
+n 234.8583 53.85827 m 247.0315 53.85827 l S
+n 244.0315 55.85827 m 247.0315 53.85827 l S
+n 244.0315 51.85827 m 247.0315 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+251.0315 28.34646 m
+354.874 28.34646 l
+356.5324 28.34646 357.874 29.68806 357.874 31.34646 c
+357.874 76.37008 l
+357.874 78.02848 356.5324 79.37008 354.874 79.37008 c
+251.0315 79.37008 l
+249.3731 79.37008 248.0315 78.02848 248.0315 76.37008 c
+248.0315 31.34646 l
+248.0315 29.68806 249.3731 28.34646 251.0315 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 276.8953 50.85827 Tm (LOAN_OBJECT) Tj T* ET
+.137255 .223529 .356863 RG
+n 358.874 53.85827 m 371.0472 53.85827 l S
+n 368.0472 55.85827 m 371.0472 53.85827 l S
+n 368.0472 51.85827 m 371.0472 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+375.0472 28.34646 m
+478.8898 28.34646 l
+480.5482 28.34646 481.8898 29.68806 481.8898 31.34646 c
+481.8898 76.37008 l
+481.8898 78.02848 480.5482 79.37008 478.8898 79.37008 c
+375.0472 79.37008 l
+373.3888 79.37008 372.0472 78.02848 372.0472 76.37008 c
+372.0472 31.34646 l
+372.0472 29.68806 373.3888 28.34646 375.0472 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 407.33 54.85827 Tm (CONDITION) Tj T* ET
+BT 1 0 0 1 412.384 46.85827 Tm (REPORT) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 644.9764 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Network model representation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 602.3764 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 27.8 Tm /F1 8.8 Tf 12.2 TL (A network model allows a record to have multiple links. LENDER and CURATOR can each connect to several LOAN) Tj T* (records, while LOAN connects to many LOAN_OBJECT records. This handles many-to-many navigation better than a) Tj T* (strict tree, but the application must manage pointer paths and temporal ownership rules carefully.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 492.4945 cm
+BT /F2 8 Tf 9.6 TL ET
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 95.88189 Tm (Network-style owner/member paths) Tj T* ET
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+3 28.34646 m
+148.1811 28.34646 l
+149.8395 28.34646 151.1811 29.68806 151.1811 31.34646 c
+151.1811 76.37008 l
+151.1811 78.02848 149.8395 79.37008 148.1811 79.37008 c
+3 79.37008 l
+1.3416 79.37008 0 78.02848 0 76.37008 c
+0 31.34646 l
+0 29.68806 1.3416 28.34646 3 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 61.20205 50.85827 Tm (LENDER) Tj T* ET
+.137255 .223529 .356863 RG
+n 152.1811 53.85827 m 164.3543 53.85827 l S
+n 161.3543 55.85827 m 164.3543 53.85827 l S
+n 161.3543 51.85827 m 164.3543 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+168.3543 28.34646 m
+313.5354 28.34646 l
+315.1938 28.34646 316.5354 29.68806 316.5354 31.34646 c
+316.5354 76.37008 l
+316.5354 78.02848 315.1938 79.37008 313.5354 79.37008 c
+168.3543 79.37008 l
+166.6959 79.37008 165.3543 78.02848 165.3543 76.37008 c
+165.3543 31.34646 l
+165.3543 29.68806 166.6959 28.34646 168.3543 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 231.0294 50.85827 Tm (LOAN) Tj T* ET
+.137255 .223529 .356863 RG
+n 317.5354 53.85827 m 329.7087 53.85827 l S
+n 326.7087 55.85827 m 329.7087 53.85827 l S
+n 326.7087 51.85827 m 329.7087 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+333.7087 28.34646 m
+478.8898 28.34646 l
+480.5482 28.34646 481.8898 29.68806 481.8898 31.34646 c
+481.8898 76.37008 l
+481.8898 78.02848 480.5482 79.37008 478.8898 79.37008 c
+333.7087 79.37008 l
+332.0503 79.37008 330.7087 78.02848 330.7087 76.37008 c
+330.7087 31.34646 l
+330.7087 29.68806 332.0503 28.34646 333.7087 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 388.8027 50.85827 Tm (CURATOR) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 471.4945 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (10.2 What happens when one person participates in several loans?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 416.6945 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (A single PARTY identity can hold several roles. For example, party P-01 may be a lender in LN-101, a curator in LN-205,) Tj T* -0.061813 Tw (and a co-owner of artifact AR-7. In a role-based relational design, these are separate role or association records referring) Tj T* 0 Tw -0.10997 Tw (to the same party_id. This avoids duplicate person records and makes it possible to check whether a curator is inspecting) Tj T* 0 Tw (an artifact in which that person has an ownership interest.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 374.0945 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 27.8 Tm /F1 8.8 Tf 12.2 TL (Custody periods remain attached to each LOAN_OBJECT. If AR-7 is loaned under LN-101 from 1 April to 30 September) Tj T* (and later under LN-205, the two custody periods are separate records. Their condition reports must not be merged) Tj T* (merely because the artifact or lender is the same.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.0945 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (10.3 Two case queries traced through each model) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 322.6945 cm
+q
+BT 1 0 0 1 0 15.6 Tm 12.2 TL /F2 8.8 Tf .12549 .156863 .2 rg (Query 1:) Tj /F1 8.8 Tf ( Find all artifacts currently held by the museum under lender P-01, including their custody dates and latest) Tj T* (condition evidence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 304.4945 cm
+q
+BT 1 0 0 1 0 3.4 Tm 12.2 TL /F2 8.8 Tf .12549 .156863 .2 rg (Query 2:) Tj /F1 8.8 Tf ( Find objects whose planned display period extends beyond the loan expiry or physical custody period.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 170.4945 cm
+q
+.137255 .223529 .356863 rg
+n 0 129 453.5433 -17 re f*
+1 1 1 rg
+n 0 112 453.5433 -43.2 re f*
+.952941 .964706 .980392 rg
+n 0 68.8 453.5433 -34.4 re f*
+1 1 1 rg
+n 0 34.4 453.5433 -34.4 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Model) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Query 1 path) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226.1024 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Query 2 path) Tj T* ET
+Q
+Q
+q
+1 0 0 1 362.1654 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Limitation) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 99.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 6.8 Tf 8.8 TL (Hierarchical) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 90.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 10.8 Tm /F1 6.8 Tf 8.8 TL (Start at P-01 ) Tj /F3 6.8 Tf 8.8 TL (\256) Tj /F1 6.8 Tf 8.8 TL ( its LOAN children ) Tj /F3 6.8 Tf 8.8 TL (\256) Tj /F1 6.8 Tf 8.8 TL T* (LOAN_OBJECT ) Tj /F3 6.8 Tf 8.8 TL (\256) Tj /F1 6.8 Tf 8.8 TL ( reports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226.1024 90.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 10.8 Tm /F1 6.8 Tf 8.8 TL (Traverse LOAN ) Tj /F3 6.8 Tf 8.8 TL (\256) Tj /F1 6.8 Tf 8.8 TL ( objects ) Tj /F3 6.8 Tf 8.8 TL (\256) Tj /F1 6.8 Tf 8.8 TL ( placement) Tj T* (branch and compare dates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 362.1654 72.8 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 28.4 Tm /F1 6.8 Tf 8.8 TL (A curator or artifact shared) Tj T* (across branches may be) Tj T* (duplicated; cross-branch) Tj T* (checks are difficult.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 56 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 6.8 Tf 8.8 TL (Network) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 47.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 10.8 Tm /F1 6.8 Tf 8.8 TL (Follow P-01 member links to LOAN, then) Tj T* (object and report sets.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226.1024 47.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 10.8 Tm /F1 6.8 Tf 8.8 TL (Navigate from LOAN_OBJECT to) Tj T* (PLACEMENT and compare date fields.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 362.1654 38.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 19.6 Tm /F1 6.8 Tf 8.8 TL (Flexible navigation, but) Tj T* (pointer maintenance and) Tj T* (history rules are complex.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 6.8 Tf 8.8 TL (Relational \(selected\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 19.6 Tm /F1 6.8 Tf 8.8 TL (Join PARTY/LENDER, LOAN,) Tj T* (LOAN_OBJECT and) Tj T* (CONDITION_REPORT using keys.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226.1024 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 19.6 Tm /F1 6.8 Tf 8.8 TL (Join LOAN_OBJECT, LOAN,) Tj T* (PLACEMENT and DISPLAY_SLOT;) Tj T* (apply date constraints.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 362.1654 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 19.6 Tm /F1 6.8 Tf 8.8 TL (Requires joins, but keys,) Tj T* (constraints and temporal) Tj T* (records are explicit.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .709804 .760784 RG
+.45 w
+n 0 129 m 453.5433 129 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 129 l S
+n 453.5433 0 m 453.5433 129 l S
+n 0 112 m 453.5433 112 l S
+n 0 68.8 m 453.5433 68.8 l S
+n 0 34.4 m 453.5433 34.4 l S
+n 85.03937 0 m 85.03937 129 l S
+n 221.1024 0 m 221.1024 129 l S
+n 357.1654 0 m 357.1654 129 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 149.4945 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (10.4 Three-schema architecture and DBMS coordination) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 74.69449 cm
+q
+.137255 .223529 .356863 rg
+n 0 69.8 453.5433 -17 re f*
+1 1 1 rg
+n 0 52.8 453.5433 -26.4 re f*
+.952941 .964706 .980392 rg
+n 0 26.4 453.5433 -26.4 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 56.8 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Level) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 56.8 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Meridian Museum representation) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 39.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (External / operational views) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 30.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Registrar sees loan and custody details; gallery planner sees slot and expiry dates; conservator sees) Tj T* (condition reports; ownership staff see ownership shares.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 13.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Conceptual schema) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Shared logical model containing PARTY, LENDER, CURATOR, ARTIFACT, LOAN, LOAN_OBJECT,) Tj T* (OWNERSHIP_SHARE, PLACEMENT and CONDITION_REPORT.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .709804 .760784 RG
+.45 w
+n 0 69.8 m 453.5433 69.8 l S
+n 0 0 m 0 69.8 l S
+n 453.5433 0 m 453.5433 69.8 l S
+n 0 0 m 453.5433 0 l S
+n 0 52.8 m 453.5433 52.8 l S
+n 0 26.4 m 453.5433 26.4 l S
+n 107.7165 0 m 107.7165 69.8 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+55 22 230 14 re
+f*
+0.356863 0.396078 0.45098 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 56.7 28.3 Tm
+(Kiruthika K \174 1924260011 \174 CSA0517) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 16 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 2559
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .760784 .811765 RG
+.4 w
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 7 Tf 8.4 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Akshaya Sangeetha | CSA0517 | Assignment 1.4 \226 CO1) Tj T* ET
+BT 1 0 0 1 516.3997 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 753.5008 cm
+q
+.137255 .223529 .356863 rg
+n 0 34.2 453.5433 -17 re f*
+1 1 1 rg
+n 0 17.2 453.5433 -17.2 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 21.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Level) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 21.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Meridian Museum representation) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Internal schema) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Physical tables, indexes, pages, storage files, transaction logs and access paths used by the DBMS.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .709804 .760784 RG
+.45 w
+n 0 34.2 m 453.5433 34.2 l S
+n 0 17.2 m 0 34.2 l S
+n 0 0 m 0 17.2 l S
+n 453.5433 17.2 m 453.5433 34.2 l S
+n 453.5433 0 m 453.5433 17.2 l S
+n 0 0 m 453.5433 0 l S
+n 0 17.2 m 453.5433 17.2 l S
+n 107.7165 17.2 m 107.7165 34.2 l S
+n 107.7165 0 m 107.7165 17.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 698.7008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (When two users update the same operational record, the DBMS uses transactions, locks or multiversion concurrency) Tj T* (control, integrity constraints and logging. For example, two users cannot assign the same display slot to overlapping) Tj T* (placements if a unique/exclusion rule is enforced. A committed update is visible consistently, while an uncommitted or) Tj T* (conflicting update is controlled by the transaction manager.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 656.1008 cm
+q
+BT 1 0 0 1 0 27.8 Tm 12.2 TL /F2 8.8 Tf .12549 .156863 .2 rg (Conclusion:) Tj /F1 8.8 Tf ( The relational model is recommended because it represents role reuse, shared ownership, custody history) Tj T* (and condition evidence with explicit keys and constraints. Hierarchical and network models can navigate records, but the) Tj T* (relational model is easier to validate and maintain for the museum\222s changing rules.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+55 22 230 14 re
+f*
+0.356863 0.396078 0.45098 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 56.7 28.3 Tm
+(Kiruthika K \174 1924260011 \174 CSA0517) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 19 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 10731
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .760784 .811765 RG
+.4 w
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 7 Tf 8.4 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Akshaya Sangeetha | CSA0517 | Assignment 1.4 \226 CO1) Tj T* ET
+BT 1 0 0 1 516.3997 28.34646 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 771.7008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (TASK 11 \226 Recommend and Defend the Final Design \(4 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 750.7008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (11.1 Recommended alternative) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 708.1008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 27.8 Tm /F1 8.8 Tf 12.2 TL (Recommend the modified relational Design C. It retains the independent LOAN occurrence and LOAN_OBJECT custody) Tj T* (record from Design B, and adds PARTY with role records and dated OWNERSHIP_SHARE history. This is the strongest) Tj T* (alternative because legal ownership and physical custody are different facts and must be stored independently.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 554.1008 cm
+q
+.137255 .223529 .356863 rg
+n 0 149 453.5433 -17 re f*
+1 1 1 rg
+n 0 132 453.5433 -26.4 re f*
+.952941 .964706 .980392 rg
+n 0 105.6 453.5433 -26.4 re f*
+1 1 1 rg
+n 0 79.2 453.5433 -26.4 re f*
+.952941 .964706 .980392 rg
+n 0 52.8 453.5433 -26.4 re f*
+1 1 1 rg
+n 0 26.4 453.5433 -26.4 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 136 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Design feature) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 136 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Recommended implementation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 294.1339 136 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Reason) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 118.8 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Identity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 109.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (PARTY\(party_id\) is shared by PERSON and) Tj T* (ORGANISATION roles.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 294.1339 109.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (One person can be lender, curator and owner) Tj T* (without duplicate identities.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 92.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Loan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 83.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (LOAN\(loan_id, lender_id, curator_id, exhibition_id,) Tj T* (start_date, expiry_date\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 294.1339 83.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (One agreement can contain multiple artifacts) Tj T* (and be extended consistently.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 66 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Custody) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 56.8 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (LOAN_OBJECT\(loan_id, line_no, artifact_id, received_on,) Tj T* (returned_on\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 294.1339 56.8 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL -0.06505 Tw (Each artifact has its own physical custody period) Tj T* 0 Tw (within a loan.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 39.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Ownership) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 30.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (OWNERSHIP_SHARE\(artifact_id, party_id, valid_from,) Tj T* (valid_to, share_percent\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 294.1339 30.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Preserves multiple owners and changes over) Tj T* (time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 13.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Evidence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (CONDITION_REPORT keyed to \(loan_id, line_no,) Tj T* (report_no\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 294.1339 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Reports remain linked to the exact object and) Tj T* (custody occurrence.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .709804 .760784 RG
+.45 w
+n 0 149 m 453.5433 149 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 149 l S
+n 453.5433 0 m 453.5433 149 l S
+n 0 132 m 453.5433 132 l S
+n 0 105.6 m 453.5433 105.6 l S
+n 0 79.2 m 453.5433 79.2 l S
+n 0 52.8 m 453.5433 52.8 l S
+n 0 26.4 m 453.5433 26.4 l S
+n 85.03937 0 m 85.03937 149 l S
+n 289.1339 0 m 289.1339 149 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 533.1008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (11.2 Trace requirements to entities, keys and associations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 343.5008 cm
+q
+.137255 .223529 .356863 rg
+n 0 184.6 453.5433 -17 re f*
+1 1 1 rg
+n 0 167.6 453.5433 -26.4 re f*
+.952941 .964706 .980392 rg
+n 0 141.2 453.5433 -26.4 re f*
+1 1 1 rg
+n 0 114.8 453.5433 -26.4 re f*
+.952941 .964706 .980392 rg
+n 0 88.4 453.5433 -35.6 re f*
+1 1 1 rg
+n 0 52.8 453.5433 -26.4 re f*
+.952941 .964706 .980392 rg
+n 0 26.4 453.5433 -26.4 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 171.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Requirement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 132.5591 171.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Entity / association) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268.622 171.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Key or constraint) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 154.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (One loan belongs to one lender) Tj T* ET
+Q
+Q
+q
+1 0 0 1 132.5591 154.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (LOAN ) Tj /F3 7.2 Tf 9.2 TL (\256) Tj /F1 7.2 Tf 9.2 TL ( LENDER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268.622 145.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (lender_id is a foreign key; each LOAN has exactly one) Tj T* (lender.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 128 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (One loan contains several artifacts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 132.5591 128 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (LOAN_OBJECT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268.622 118.8 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Primary key \(loan_id, line_no\); artifact_id references) Tj T* (ARTIFACT.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 92.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (An artifact can have successive) Tj T* (loans) Tj T* ET
+Q
+Q
+q
+1 0 0 1 132.5591 101.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (LOAN_OBJECT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268.622 92.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Multiple loan-object rows may reference the same) Tj T* (artifact, with non-overlapping custody periods.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 75.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Ownership is shared and changes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 132.5591 75.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (OWNERSHIP_SHARE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268.622 56.8 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 20.4 Tm /F1 7.2 Tf 9.2 TL (\(artifact_id, party_id, valid_from\); valid periods must not) Tj T* (overlap for the same party and shares total 100% at) Tj T* (each date.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 39.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Reports identify condition evidence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 132.5591 39.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (CONDITION_REPORT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268.622 30.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (\(loan_id, line_no, report_no\); stage distinguishes) Tj T* (incoming and outgoing inspection.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Placement must match custody and) Tj T* (exhibition) Tj T* ET
+Q
+Q
+q
+1 0 0 1 132.5591 13.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (PLACEMENT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268.622 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Composite foreign keys to LOAN_OBJECT and) Tj T* (DISPLAY_SLOT; dates must fall within valid periods.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .709804 .760784 RG
+.45 w
+n 0 184.6 m 453.5433 184.6 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 184.6 l S
+n 453.5433 0 m 453.5433 184.6 l S
+n 0 167.6 m 453.5433 167.6 l S
+n 0 141.2 m 453.5433 141.2 l S
+n 0 114.8 m 453.5433 114.8 l S
+n 0 88.4 m 453.5433 88.4 l S
+n 0 52.8 m 453.5433 52.8 l S
+n 0 26.4 m 453.5433 26.4 l S
+n 127.5591 0 m 127.5591 184.6 l S
+n 263.622 0 m 263.622 184.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 322.5008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (11.3 Query examples and constraint validation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 292.1008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 15.6 Tm /F1 8.8 Tf 12.2 TL (The following SQL illustrates how the design can be checked. These are proposed validation queries and expected) Tj T* (outcomes, not measured execution results from a running database.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 274.1008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Query A \226 identify a placement that exceeds the loan expiry or custody period:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 176.6008 cm
+%PreformattedPara
+.12549 .156863 .2 rg
+BT 1 0 0 1 36 86.5 Tm /F4 7 Tf 8.5 TL (SELECT p.placement_id, p.loan_id, p.line_no) Tj T* (FROM PLACEMENT p) Tj T* (JOIN LOAN l) Tj T* (  ON l.loan_id = p.loan_id) Tj T* (JOIN LOAN_OBJECT o) Tj T* (  ON o.loan_id = p.loan_id) Tj T* ( AND o.line_no = p.line_no) Tj T* (WHERE p.to_date > l.expiry_date) Tj T* (   OR p.from_date < o.received_on) Tj T* (   OR \(o.returned_on IS NOT NULL) Tj T* (       AND p.to_date > o.returned_on\);) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 146.2008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 15.6 Tm /F1 8.8 Tf 12.2 TL (Expected result: no rows. Any returned row indicates that a display period exceeds a permitted loan or custody date and) Tj T* (must be corrected before approval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 128.2008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Query B \226 check whether ownership shares total 100% on a selected date:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 73.20079 cm
+%PreformattedPara
+.12549 .156863 .2 rg
+BT 1 0 0 1 36 44 Tm /F4 7 Tf 8.5 TL (SELECT artifact_id, SUM\(share_percent\) AS total_share) Tj T* (FROM OWNERSHIP_SHARE) Tj T* (WHERE valid_from <= DATE '2026-07-01') Tj T* (  AND \(valid_to IS NULL OR valid_to > DATE '2026-07-01'\)) Tj T* (GROUP BY artifact_id) Tj T* (HAVING SUM\(share_percent\) <> 100;) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+55 22 230 14 re
+f*
+0.356863 0.396078 0.45098 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 56.7 28.3 Tm
+(Kiruthika K \174 1924260011 \174 CSA0517) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/Contents 21 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 22 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 2574
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .760784 .811765 RG
+.4 w
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 7 Tf 8.4 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Akshaya Sangeetha | CSA0517 | Assignment 1.4 \226 CO1) Tj T* ET
+BT 1 0 0 1 516.3997 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 763.3008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 15.6 Tm /F1 8.8 Tf 12.2 TL (Expected result: no rows for artifacts with complete, valid ownership data. A returned artifact identifies a missing,) Tj T* (duplicated or inconsistent ownership share.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 742.3008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (11.4 Cross-table rules and scale) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 687.5008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (Important cross-table rules include: ownership shares for an artifact must total 100% at every valid time; a party\222s) Tj T* (ownership periods must be date-valid; placement must fit within loan, custody and exhibition dates; and overlapping) Tj T* (placements must not assign one slot to two objects or one object to two slots. Some temporal rules require a database) Tj T* (trigger, exclusion constraint or controlled transaction because a simple row-level CHECK cannot validate other rows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 632.7008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (Growing the lender population to 100,000 does not require changing the conceptual model. Indexes should be created) Tj T* (on lender_id, loan_id, artifact_id and the relevant date columns. A composite index such as LOAN\(lender_id, start_date\)) Tj T* (can support lender loan searches. Foreign-key columns should be indexed where joins and referential checks are) Tj T* (frequent. Query plans and representative data volumes should be tested before selecting final index order.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 590.1008 cm
+q
+BT 1 0 0 1 0 27.8 Tm 12.2 TL /F2 8.8 Tf .12549 .156863 .2 rg (Defence:) Tj /F1 8.8 Tf ( The recommendation is based on correctness of identity, temporal ownership, custody and condition) Tj T* (evidence\227not on the number of tables. Separating these facts prevents an ownership change from rewriting the) Tj T* (museum\222s historical custody record.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+55 22 230 14 re
+f*
+0.356863 0.396078 0.45098 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 56.7 28.3 Tm
+(Kiruthika K \174 1924260011 \174 CSA0517) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+22 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+23 0 obj
+<<
+/Contents 24 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 25 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+24 0 obj
+<<
+/Length 10514
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .760784 .811765 RG
+.4 w
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 7 Tf 8.4 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Akshaya Sangeetha | CSA0517 | Assignment 1.4 \226 CO1) Tj T* ET
+BT 1 0 0 1 516.3997 28.34646 Tm (Page 6) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 771.7008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (TASK 12 \226 Re-evaluate and Adapt the Design \(8 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 740.3008 cm
+q
+BT 1 0 0 1 0 15.6 Tm 12.2 TL /F2 8.8 Tf .12549 .156863 .2 rg (Changed requirement:) Tj /F1 8.8 Tf ( Artifacts may have shared legal ownership, and ownership shares can change while an existing) Tj T* (loan remains in force. The custody record must remain distinct from the ownership history.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 697.7008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 27.8 Tm /F1 8.8 Tf 12.2 TL -0.00692 Tw (Decision: MODIFY the original loan coordination model by retaining LOAN, LOAN_OBJECT, CONDITION_REPORT and) Tj T* 0 Tw (PLACEMENT, and adding or strengthening the PARTY and OWNERSHIP_SHARE structures. The loan and custody) Tj T* (records are not replaced when ownership changes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 676.7008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (A. Impact Analysis \(2 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 658.7008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.A.1 Original assumption invalidated) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 603.9008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (The original assumption that one current lender fully describes the legal ownership of an artifact is no longer valid. A) Tj T* (lender may coordinate or represent a loan, but the artifact can have several legal owners. Also, the owners and their) Tj T* (percentage shares may change during the loan. Therefore, lender identity cannot be used as a substitute for ownership) Tj T* (history.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 585.9008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.A.2 Affected entities, associations, keys and temporal rules) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.9008 cm
+q
+.137255 .223529 .356863 rg
+n 0 157 453.5433 -17 re f*
+1 1 1 rg
+n 0 140 453.5433 -17.2 re f*
+.952941 .964706 .980392 rg
+n 0 122.8 453.5433 -26.4 re f*
+1 1 1 rg
+n 0 96.4 453.5433 -26.4 re f*
+.952941 .964706 .980392 rg
+n 0 70 453.5433 -26.4 re f*
+1 1 1 rg
+n 0 43.6 453.5433 -17.2 re f*
+.952941 .964706 .980392 rg
+n 0 26.4 453.5433 -26.4 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 144 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Area) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 144 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Required change) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 126.8 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (PARTY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 126.8 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Use one stable party_id for each person or organisation. A party may hold owner, lender or curator roles.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 109.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (OWNERSHIP_SHARE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 100.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Store artifact_id, party_id, valid_from, valid_to and share_percent. Each change creates a new dated) Tj T* (version instead of overwriting the old share.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 83.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (LOAN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 74 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Retain loan_id as the stable identifier for the loan agreement. lender_id identifies the coordinating lender,) Tj T* (not the complete list of legal owners.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 56.8 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (LOAN_OBJECT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 47.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Retain \(loan_id, line_no\) and custody dates. Ownership changes must not alter received_on or) Tj T* (returned_on.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 30.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (CONDITION_REPORT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 30.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Keep each report linked to its loan-object occurrence, stage, date, findings and inspector.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 13.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Temporal constraints) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Ownership periods must be valid and shares must total 100% at each relevant date. Custody periods) Tj T* (remain independently valid.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .709804 .760784 RG
+.45 w
+n 0 157 m 453.5433 157 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 157 l S
+n 453.5433 0 m 453.5433 157 l S
+n 0 140 m 453.5433 140 l S
+n 0 122.8 m 453.5433 122.8 l S
+n 0 96.4 m 453.5433 96.4 l S
+n 0 70 m 453.5433 70 l S
+n 0 43.6 m 453.5433 43.6 l S
+n 0 26.4 m 453.5433 26.4 l S
+n 107.7165 0 m 107.7165 157 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 407.9008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.A.3 Why the old identifier alone is insufficient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.1008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (An artifact_id identifies the physical catalogued artifact, but it does not describe who owned it at a particular time or what) Tj T* (percentage each party owned. Similarly, loan_id identifies the agreement but cannot represent changing ownership) Tj T* (shares. The additional composite identity of OWNERSHIP_SHARE\227\(artifact_id, party_id, valid_from\)\227records the) Tj T* (owner and the start of that ownership period.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 322.7008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 15.6 Tm /F1 8.8 Tf 12.2 TL -0.026927 Tw (Example: AR-7 is owned 60% by P1 and 40% by P2 before 1 July. P1 transfers 30% to P3 on 1 July. The new ownership) Tj T* 0 Tw (becomes P1 30%, P2 40%, P3 30%. Loan LN-101 and its custody dates remain unchanged.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 231.9008 cm
+q
+.137255 .223529 .356863 rg
+n 0 85.8 453.5433 -17 re f*
+1 1 1 rg
+n 0 68.8 453.5433 -17.2 re f*
+.952941 .964706 .980392 rg
+n 0 51.6 453.5433 -17.2 re f*
+1 1 1 rg
+n 0 34.4 453.5433 -17.2 re f*
+.952941 .964706 .980392 rg
+n 0 17.2 453.5433 -17.2 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 72.8 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Party) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 72.8 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Before 1 July) Tj T* ET
+Q
+Q
+q
+1 0 0 1 211.9291 72.8 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (From 1 July) Tj T* ET
+Q
+Q
+q
+1 0 0 1 319.6457 72.8 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Effect on custody) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 55.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (P1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 55.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (60%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 211.9291 55.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (30%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 319.6457 55.6 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (No change) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (P2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 38.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (40%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 211.9291 38.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (40%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 319.6457 38.4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (No change) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (P3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 21.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 211.9291 21.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (30%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 319.6457 21.2 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (No change) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Total) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (100%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 211.9291 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (100%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 319.6457 4 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (LN-101 remains active) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .709804 .760784 RG
+.45 w
+n 0 85.8 m 453.5433 85.8 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 85.8 l S
+n 453.5433 0 m 453.5433 85.8 l S
+n 0 68.8 m 453.5433 68.8 l S
+n 0 51.6 m 453.5433 51.6 l S
+n 0 34.4 m 453.5433 34.4 l S
+n 0 17.2 m 453.5433 17.2 l S
+n 99.2126 0 m 99.2126 85.8 l S
+n 206.9291 0 m 206.9291 85.8 l S
+n 314.6457 0 m 314.6457 85.8 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 213.9008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.A.4 Effect across the three-schema architecture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 159.1008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (Operational views: ownership staff see share history; registrars continue to see loan and custody dates; conservators) Tj T* (continue to see condition evidence. Conceptual schema: add the dated OWNERSHIP_SHARE association and maintain) Tj T* (separate loan/custody entities. Internal schema: add the required table, indexes and constraints. Existing operational) Tj T* (views can retain their column names and interface while the underlying schema is extended.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 138.1008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (B. Evaluation of the Original Design \(2 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 95.50079 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 27.8 Tm /F1 8.8 Tf 12.2 TL (The original Design B correctly models an independent loan occurrence, multiple objects in one loan, custody dates and) Tj T* (condition reports attached to each LOAN_OBJECT. However, it cannot store multiple legal owners or the history of) Tj T* (changing ownership shares. Therefore, Design B alone does not satisfy the changed rule.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+55 22 230 14 re
+f*
+0.356863 0.396078 0.45098 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 56.7 28.3 Tm
+(Kiruthika K \174 1924260011 \174 CSA0517) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+25 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+26 0 obj
+<<
+/Contents 27 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 28 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+27 0 obj
+<<
+/Length 9002
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .760784 .811765 RG
+.4 w
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 7 Tf 8.4 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Akshaya Sangeetha | CSA0517 | Assignment 1.4 \226 CO1) Tj T* ET
+BT 1 0 0 1 516.3997 28.34646 Tm (Page 7) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 738.9008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (Design C is suitable because it adds PARTY and dated OWNERSHIP_SHARE independently of LOAN. The) Tj T* (recommended design retains the strong parts of B and incorporates the ownership-history feature of C. Stable primary) Tj T* (keys such as party_id, artifact_id and loan_id remain unchanged. The new constraints concern ownership periods and) Tj T* (share totals, rather than replacing the stable identifiers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 717.9008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (C. Adaptation or Redesign \(2 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 699.9008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.C.1 Revised EER structure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 569.3417 cm
+BT /F2 8 Tf 9.6 TL ET
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 118.5591 Tm (Revised ownership and custody paths) Tj T* ET
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+3 28.34646 m
+82.03937 28.34646 l
+83.69777 28.34646 85.03937 29.68806 85.03937 31.34646 c
+85.03937 76.37008 l
+85.03937 78.02848 83.69777 79.37008 82.03937 79.37008 c
+3 79.37008 l
+1.3416 79.37008 0 78.02848 0 76.37008 c
+0 31.34646 l
+0 29.68806 1.3416 28.34646 3 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 30.65819 50.85827 Tm (PARTY) Tj T* ET
+.137255 .223529 .356863 RG
+n 86.03937 53.85827 m 98.2126 53.85827 l S
+n 95.2126 55.85827 m 98.2126 53.85827 l S
+n 95.2126 51.85827 m 98.2126 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+102.2126 28.34646 m
+181.252 28.34646 l
+182.9104 28.34646 184.252 29.68806 184.252 31.34646 c
+184.252 76.37008 l
+184.252 78.02848 182.9104 79.37008 181.252 79.37008 c
+102.2126 79.37008 l
+100.5542 79.37008 99.2126 78.02848 99.2126 76.37008 c
+99.2126 31.34646 l
+99.2126 29.68806 100.5542 28.34646 102.2126 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 105.9518 54.85827 Tm (OWNERSHIP_SHARE) Tj T* ET
+BT 1 0 0 1 114.2083 46.85827 Tm (\(valid dates + %\)) Tj T* ET
+.137255 .223529 .356863 RG
+n 185.252 53.85827 m 197.4252 53.85827 l S
+n 194.4252 55.85827 m 197.4252 53.85827 l S
+n 194.4252 51.85827 m 197.4252 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+201.4252 28.34646 m
+280.4646 28.34646 l
+282.123 28.34646 283.4646 29.68806 283.4646 31.34646 c
+283.4646 76.37008 l
+283.4646 78.02848 282.123 79.37008 280.4646 79.37008 c
+201.4252 79.37008 l
+199.7668 79.37008 198.4252 78.02848 198.4252 76.37008 c
+198.4252 31.34646 l
+198.4252 29.68806 199.7668 28.34646 201.4252 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 223.4484 50.85827 Tm (ARTIFACT) Tj T* ET
+.137255 .223529 .356863 RG
+n 284.4646 53.85827 m 296.6378 53.85827 l S
+n 293.6378 55.85827 m 296.6378 53.85827 l S
+n 293.6378 51.85827 m 296.6378 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+300.6378 28.34646 m
+379.6772 28.34646 l
+381.3356 28.34646 382.6772 29.68806 382.6772 31.34646 c
+382.6772 76.37008 l
+382.6772 78.02848 381.3356 79.37008 379.6772 79.37008 c
+300.6378 79.37008 l
+298.9794 79.37008 297.6378 78.02848 297.6378 76.37008 c
+297.6378 31.34646 l
+297.6378 29.68806 298.9794 28.34646 300.6378 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 314.1 54.85827 Tm (LOAN_OBJECT) Tj T* ET
+BT 1 0 0 1 312.7385 46.85827 Tm (\(custody period\)) Tj T* ET
+.137255 .223529 .356863 RG
+n 383.6772 53.85827 m 395.8504 53.85827 l S
+n 392.8504 55.85827 m 395.8504 53.85827 l S
+n 392.8504 51.85827 m 395.8504 53.85827 l S
+.862745 .901961 .945098 rg
+.376471 .490196 .607843 RG
+n
+399.8504 28.34646 m
+478.8898 28.34646 l
+480.5482 28.34646 481.8898 29.68806 481.8898 31.34646 c
+481.8898 76.37008 l
+481.8898 78.02848 480.5482 79.37008 478.8898 79.37008 c
+399.8504 79.37008 l
+398.192 79.37008 396.8504 78.02848 396.8504 76.37008 c
+396.8504 31.34646 l
+396.8504 29.68806 398.192 28.34646 399.8504 28.34646 c
+h
+B*
+.12549 .156863 .2 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 403.2011 50.85827 Tm (CONDITION_REPORT) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 514.5417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL -0.044972 Tw (The diagram shows two independent paths to ARTIFACT. PARTY reaches ARTIFACT through OWNERSHIP_SHARE to) Tj T* 0 Tw (record legal ownership. LOAN reaches ARTIFACT through LOAN_OBJECT to record a particular borrowing and custody) Tj T* (period. CONDITION_REPORT remains dependent on the LOAN_OBJECT. PLACEMENT continues to connect the loan) Tj T* (object to a display slot for a valid date range.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 496.5417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.C.2 Revised relational schema) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 339.5417 cm
+%PreformattedPara
+.12549 .156863 .2 rg
+BT 1 0 0 1 36 146 Tm /F4 7 Tf 8.5 TL (PARTY\(party_id, name, party_type, contact\)) Tj T* (LENDER\(party_id, lender_code\)) Tj T* (CURATOR\(party_id, staff_no, unit_id\)) Tj T* (ARTIFACT\(artifact_id, accession_no, description,) Tj T* (         unit_id, current_lender_id\)) Tj T* (OWNERSHIP_SHARE\(artifact_id, party_id, valid_from,) Tj T* (                valid_to, share_percent\)) Tj T* (EXHIBITION\(exhibition_id, exhibition_code, name,) Tj T* (           open_date, close_date\)) Tj T* (DISPLAY_SLOT\(exhibition_id, slot_no, location\)) Tj T* (LOAN\(loan_id, loan_ref_no, lender_id, curator_id,) Tj T* (     exhibition_id, start_date, expiry_date\)) Tj T* (LOAN_OBJECT\(loan_id, line_no, artifact_id, received_on,) Tj T* (            returned_on, insured_value\)) Tj T* (CONDITION_REPORT\(loan_id, line_no, report_no,) Tj T* (                 report_date, stage, findings, inspector_id\)) Tj T* (PLACEMENT\(placement_id, loan_id, line_no, exhibition_id,) Tj T* (          slot_no, from_date, to_date\)) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 296.9417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 27.8 Tm /F1 8.8 Tf 12.2 TL (A further OWNER_CONSENT association may be added if the museum must preserve evidence that each legal owner) Tj T* (approved a particular loan. It can record loan_id, artifact_id, party_id, consent_date, consent_status and the authorised) Tj T* (share at approval. This records loan authorisation separately from the changing ownership history.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 278.9417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.C.3 Migration of existing records) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 261.4417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 12 2.9 Tm /F1 8.6 Tf 11.5 TL -7 0 Td (\177 Create PARTY records for existing lenders, curators and known owners, assigning stable party_id values.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 243.9417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 12 2.9 Tm /F1 8.6 Tf 11.5 TL -7 0 Td (\177 Load the existing artifact and loan records without changing artifact_id or loan_id.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 214.9417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 12 14.4 Tm /F1 8.6 Tf 11.5 TL -7 0 Td (\177 Create OWNERSHIP_SHARE rows from verified legal documents. Do not assume that the current lender owns 100% of) Tj T* 7 0 Td (an artifact.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 197.4417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 12 2.9 Tm /F1 8.6 Tf 11.5 TL -7 0 Td (\177 Preserve all existing LOAN_OBJECT custody dates and CONDITION_REPORT records exactly as historical evidence.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 179.9417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 12 2.9 Tm /F1 8.6 Tf 11.5 TL -7 0 Td (\177 Validate ownership periods, share totals and foreign keys before enabling the revised views.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 162.4417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 12 2.9 Tm /F1 8.6 Tf 11.5 TL -7 0 Td (\177 Keep a migration log with source record, new key, validation status and any unresolved ownership evidence.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 132.0417 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 15.6 Tm /F1 8.8 Tf 12.2 TL (If historical ownership evidence is unavailable, mark it as unknown or pending verification; do not invent earlier share) Tj T* (percentages. This preserves the distinction between a missing record and a proven ownership fact.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 111.0417 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (D. Evidence-Based Defence \(2 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 93.04173 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.D.1 New identity and participation rules) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+55 22 230 14 re
+f*
+0.356863 0.396078 0.45098 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 56.7 28.3 Tm
+(Kiruthika K \174 1924260011 \174 CSA0517) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+28 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+29 0 obj
+<<
+/Contents 30 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 31 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+30 0 obj
+<<
+/Length 5978
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .760784 .811765 RG
+.4 w
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 7 Tf 8.4 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Akshaya Sangeetha | CSA0517 | Assignment 1.4 \226 CO1) Tj T* ET
+BT 1 0 0 1 516.3997 28.34646 Tm (Page 8) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 738.9008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (PARTY is the stable identity. A party can participate in several loans and can own shares in several artifacts.) Tj T* (OWNERSHIP_SHARE is identified by artifact, party and valid_from. LOAN_OBJECT is identified by loan_id and line_no.) Tj T* (The two identities serve different purposes: one describes legal ownership over time, while the other describes a) Tj T* (particular custody occurrence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 720.9008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.D.2 Query to reveal an incorrect migration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 657.4008 cm
+%PreformattedPara
+.12549 .156863 .2 rg
+BT 1 0 0 1 36 52.5 Tm /F4 7 Tf 8.5 TL (-- Find artifacts whose active ownership shares do not total 100%) Tj T* (SELECT artifact_id, SUM\(share_percent\) AS total_share) Tj T* (FROM OWNERSHIP_SHARE) Tj T* (WHERE valid_from <= CURRENT_DATE) Tj T* (  AND \(valid_to IS NULL OR valid_to > CURRENT_DATE\)) Tj T* (GROUP BY artifact_id) Tj T* (HAVING SUM\(share_percent\) <> 100;) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 614.8008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 27.8 Tm /F1 8.8 Tf 12.2 TL (A returned row identifies an artifact whose migrated current shares are incomplete or exceed 100%. A second validation) Tj T* (should check that no party has overlapping ownership periods for the same artifact. Historical custody and) Tj T* (condition-report rows should also be compared by their original keys and counts before and after migration.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 596.8008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.D.3 Effect on generated data and relationship counts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 529.8008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 52.2 Tm /F1 8.8 Tf 12.2 TL (The new requirement increases the number of OWNERSHIP_SHARE rows because one artifact can have several) Tj T* (owners and each share change creates a new dated row. It does not require a new LOAN_OBJECT or) Tj T* (CONDITION_REPORT merely because ownership changes. For AR-7, the July transfer adds a new ownership state) Tj T* (while the existing LN-101 custody row and its condition reports remain the same. Thus, ownership-history counts may) Tj T* (increase while custody-record counts remain unchanged.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 511.8008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.D.4 Operational views and interface preservation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 457.0008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (Existing registrar, gallery-planning and conservation views can remain available. A registrar view can continue showing) Tj T* (loan_ref_no, artifact accession number, received_on, returned_on and expiry_date. A separate ownership view can) Tj T* (show party names, share percentages and validity dates. This avoids forcing operational users to treat a new owner as a) Tj T* (new loan or a new custody event.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 439.0008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.D.5 Cost of extra association and history checks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 384.2008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL (The revised model requires an additional table, indexes, validation logic and more joins for ownership reports. It also) Tj T* -0.036461 Tw (requires checks for date overlaps and share totals. These costs are justified because overwriting an owner would destroy) Tj T* 0 Tw (legal history and could make earlier condition evidence appear to relate to the wrong ownership state. Indexes on) Tj T* (\(artifact_id, valid_from\), party_id and loan_id support the main searches.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 366.2008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (12.D.6 Final decision) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 299.2008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 52.2 Tm /F1 8.8 Tf 12.2 TL (The final decision is to MODIFY the original design. Retain LOAN, LOAN_OBJECT, CONDITION_REPORT and) Tj T* (PLACEMENT because they correctly represent loan coordination, physical custody, condition evidence and exhibition) Tj T* (placement. Add PARTY and temporal OWNERSHIP_SHARE, and add OWNER_CONSENT when approval by every) Tj T* (owner must be evidenced. Ownership changes must create new dated ownership rows; they must never rewrite custody) Tj T* (dates or condition reports. This directly satisfies the changed Meridian Museum requirement.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 286.2008 cm
+Q
+q
+1 0 0 1 62.69291 284.5008 cm
+q
+.7 w
+1 J
+.376471 .490196 .607843 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 62.69291 278.5008 cm
+Q
+q
+1 0 0 1 62.69291 257.5008 cm
+q
+.137255 .223529 .356863 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Overall Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 202.7008 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 40 Tm /F1 8.8 Tf 12.2 TL -0.09979 Tw (A modified relational design provides a reliable database for Meridian Museum. It supports repeated loans, multiple roles,) Tj T* 0 Tw (shared and changing legal ownership, separate custody periods, exhibition placement and traceable condition evidence.) Tj T* (Stable primary keys preserve identity, while dated associations preserve historical changes. Constraints, transactions) Tj T* (and indexes help maintain correctness as the museum\222s data grows.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+55 22 230 14 re
+f*
+0.356863 0.396078 0.45098 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 56.7 28.3 Tm
+(Kiruthika K \174 1924260011 \174 CSA0517) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+31 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 32
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000162 00000 n 
+0000000211 00000 n 
+0000000475 00000 n 
+0000009113 00000 n 
+0000009220 00000 n 
+0000009327 00000 n 
+0000009439 00000 n 
+0000009516 00000 n 
+0000009622 00000 n 
+0000009889 00000 n 
+0000022125 00000 n 
+0000022233 00000 n 
+0000022500 00000 n 
+0000025112 00000 n 
+0000025220 00000 n 
+0000025487 00000 n 
+0000036272 00000 n 
+0000036380 00000 n 
+0000036647 00000 n 
+0000039274 00000 n 
+0000039382 00000 n 
+0000039649 00000 n 
+0000050217 00000 n 
+0000050325 00000 n 
+0000050592 00000 n 
+0000059647 00000 n 
+0000059755 00000 n 
+0000060022 00000 n 
+0000066053 00000 n 
+trailer
+<<
+/Size 32
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+66161
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [33 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 33 0 R] >> >> >>
+endobj
+32 0 obj
+<< /Length 24278 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^÷jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^∞jumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:570cc189-53e2-4a5c-8d7c-fb43d3ade484   †jumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-12-29T14:50:09.833195ZrallActionsIncludedÙ   ¶jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    vcbor•jexclusionsÅ¢estart flength^÷dnamenjumbf manifestcalgfsha256dhashX ΩÔcÇﬂG·ñ%à{çHàb=˝5Ÿà/Gá≈≠∞®Õ?ï¶cpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:d3135450-7d3a-4a51-b014-902e85d1d099tclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:570cc189-53e2-4a5c-8d7c-fb43d3ade484/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ?q˛’dõzalyöÌrÉ}5á-ÅÊÓÿq∫–“/xge¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX ˘S±„2[À;ãwC%/ú!Ñ/™táîpï{¢?◊Jr{hdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYå0Çà	*ÜHÜ˜†Çy0Çu10	`ÜHe 0Åà*ÜHÜ˜	†yw0u
++Éø0010	`ÜHe  ¸“âk†ﬂﬂ-åZü˜ı]ÜŒ˛Ssá8ªŸÈ„æñÖp	 îﬁ$æhUö20261229145017.593547Z0Ä	 Ê„~ƒÛ‘Ä†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" `|ñ*X≤wfx£[÷ˇî@ﬂ5çrm£$h»m6îh¿0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄ-=äƒ˙&¢ëxê“,¸˙:M2q NWŸçÌ‰c‚k2¡ê“√ 1™ƒSH¡˘~¡ö
+>Jû1◊ÁLØ•ÎqâÜÁUÜ]8kß∂#%Y“ı§?eˇKßPQßòX´X£∆m6£Íxë∏ìw∂œìK†˚ïê•ptµ•!ïÏ◊$tF–∆ÔÛ¨2†g?ÆœîÛÍ(i»o”›bô™ÅL+˚ÑbñE€c$8¢UMä∆[w4ò÷*‰Sﬂ‡Åﬂ/ΩK≤B2›≥≠î=È.(%]\„∆ëõ»<œÙ∏õ5äÒ”H‹k†ªÂ(|π$w^±~ªP™F≈â”¡≠Ë+fï∆lÎﬁõ».Zª›{ËÈ/œ‡¥N%∞h#ß´pÅ6aÇöU~fæ}=6˛ó≥Ω81÷ı˜´&Äï´@©û5QÓ ıhÊ	Ç	ø+ÌãÁhTÚú∂¢êÇFü9ªæ ¡˝úcΩp∆Øﬂ¨Iéó0Fá©¬è≈g\·§£erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261228171200Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261228171200Z†20270104171159Z°"0 0	+020161230171200Z°#0!0	+0ïùµº(¯º{wMÆ0	*ÜHÜ˜ ÇÅ ÆÒ¶2ΩI¿McDıüa‰Wò_„!_ÒcÜ±e—}ßèûN∏˜N∞@:„té+ı\K›ªsæ≥¯òI£˘›∞„Idê;r˜ûƒnsFOMJ;>Ö√áJ¯—˛jÍìPq=∑äÚ{ÁR6Ÿ˝5Cq∞´oœ€O&ª—Q]SKËE»„ç9*‘K IôﬂrL®†‚êCüR¸'ÎRök[¯ wxUa˝[.u√#ihm4–‰òu&i…Ïßøë-ñì$!A{Q¢’”?˛6ãÈ_ÔÂë™’∫8Ω±i√Dx+Ó¶GÆ¨QﬁlË1/òÎ&`q‹!xC∆ò{$O⁄zW*d19©j”moW"?:ÄÒk“À<»≤ø«>¨Wº ÷⁄@•ù,DÕÛ≤H1˘¬7&o:¨p–Îı -\¬Sc∑A∞}UZ–√ãzëÜlâ¸ú∫–£F*D≤b¸UCÓkﬁ°§åÚêÚ}#?Bj¬ÒÎçñÈ÷XkSBü‘@≈‡Ç†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&t                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ˆY }»∂˝œRTkÚ|⁄Øs=d
+¢Á◊¡äDf-4Lk∑˚Ω ï)˘ùWã@`≥¯òO‘E®Ë~™œúÛÅ‚a5;oj$¢ßPu1∆xß Ä'´rèÕ‹±„•à∞l?öÀ:˛n´Ìúdv‚Ù(B¡ı$wv(Câ·¥LhLP˝G,A’„ªÁ¥^•€œé9arﬂ®}Æäà Ã÷†tt“^≈éäÒ’≈πq‡f886√V¢Ç«8ùfﬂ]I#”§^€M›±BM•≥Pô`¨~«Z¢s⁄‹›O=≤~zªçıhS&rÔõ9‚h@wnÇ‡mÜâÏ∫óò´;ñNÊö Aîƒ];
+endstream
+endobj
+33 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 32 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000066880 00001 n 
+32 2
+0000067015 00000 n 
+0000091396 00000 n 
+trailer
+<< /Size 34 /Root 3 1 R /Prev 66161 >>
+startxref
+91592
+%%EOF
